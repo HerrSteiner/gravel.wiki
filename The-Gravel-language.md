@@ -44,11 +44,10 @@ is slower because the single event is distributed over 32 clockbeats.
 `t1:{bd}/8;` 
 
 is therefore faster Here the trackname is just **1**. 
+As mentioned above, several patterns can be combined in one track:
+
+`tCombined:[bd,0*7],{0*3,sd,0,sd};`
 
 the speed of the sequencer can be changed with the command **bpm**, default are 140bpm. This changes it to 120bpm after being evaluated with **shift** and **return**:
 
 `bpm 120;`
-
-# parameters and automation
-
-One main advantage of Gravel are the multiple ways to sequence parameters of the instruments.
