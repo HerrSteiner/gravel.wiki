@@ -4,7 +4,7 @@ Gravel is a live coding system consisting on the sequencer and its editor via wh
 
 Additional to the instrument name which is used in Gravel to reference that instruments, various parameters can be also defined to control several aspects like the pitch and duration from the sequencer, which is one of the core features of Gravel. Its easy to vary or randomize these parameters in the sequencer and create so with little code complex, evolving patterns.
 
-![Gravel Editor](https://github.com/HerrSteiner/gravel/blob/782ecb0bfff003993132972f86c55bdd84a479ba/Documentation/gravelEditor.png)
+![Gravel Editor](https://github.com/HerrSteiner/gravel/blob/9d3d7e0bf28474e6c86e5e9faf0eef394bd1a502/Documentation/gravelEditor.png)
 
 The top section with the syntax highlighted code is the main area in which the user types in and evaluates Gravel code. The contents can be stored as a textfile and later opened or merge loaded to existing code via the file function in the menu.
 
