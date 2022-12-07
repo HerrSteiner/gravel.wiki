@@ -4,3 +4,4 @@ Gravel is a live coding system consisting on the sequencer and its editor via wh
 
 Additional to the instrument name which is used in Gravel to reference that instruments, various parameters can be also defined to control several aspects like the pitch and duration from the sequencer, which is one of the core features of Gravel. Its easy to vary or randomize these parameters in the sequencer and create so with little code complex, evolving patterns.
 
+![Gravel Editor](https://github.com/HerrSteiner/gravel/blob/782ecb0bfff003993132972f86c55bdd84a479ba/Documentation/gravelEditor.png)
